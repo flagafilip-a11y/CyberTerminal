@@ -1,0 +1,58 @@
+.terminal-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.terminal-history {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.terminal-line {
+  margin-bottom: 5px;
+}
+
+.terminal-line.info {
+  color: var(--amber-neon);
+  font-weight: bold;
+}
+
+.terminal-line.input {
+  color: var(--green-neon);
+}
+
+.terminal-line.output {
+  color: #ccc;
+}
+
+.terminal-line.error {
+  color: var(--red-neon);
+  text-shadow: 0 0 5px var(--red-glow);
+}
+
+.terminal-input-line {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid var(--amber-neon);
+  align-items: center;
+}
+
+.cursor {
+  color: var(--amber-neon);
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.terminal-input-line input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--amber-neon);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  outline: none;
+}

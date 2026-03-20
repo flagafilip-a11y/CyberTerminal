@@ -1,0 +1,469 @@
+﻿Rozdział 1: Stan Umysłu
+  
+
+Rok 2031. Mieszkalny CyberBlok 4, Nowa Warszawa, Poziom -2.
+Ciemność w ciasnej kapsule sypialnej Fagatki rozdarł nagły, pulsujący na czerwono komunikat wyświetlony bezpośrednio na siatkówce oka. Była dokładnie 6:30. System audio, zintegrowany z implantem słuchowym, najpierw nieprzyjemnie zatrzeszczał, a po chwili wypełnił się chłodnym, dobrze znanym głosem.
+  
+
+— Wstawaj, Misio robota jest — rzucił Flager bez cienia litości. — Hajs się sam nie zrobi.
+Fagatka jęknął cicho, przecierając piekące oczy, w których wciąż ładowały się paski aktualizacji oprogramowania.
+— Kurwa, Flager... Jest środek nocy. Ja jeszD
+cze śpie — wycharczał, próbując złapać kontakt z rzeczywistością. — Poza tym mam problem biologiczny. Wciągnąłem wczoraj te przydziałowe nuggetsy z automatu i mam taką srakę, że nawet nanoboty medyczne złożyły wypowiedzenie.
+Po drugiej stronie łącza zapadła krótka, wymowna cisza. Flager, siedzący w swoim centrum dowodzenia, otoczony błękitną poświatą holograficznych monitorów, jedynie ciężko westchnął.
+— Zajebiście. Cieszę się, że u ciebie wszystko stabilnie — odparł sarkastycznie. — Dobra, słuchaj, mamy problem. Główny światłowód w twoim sektorze leży. Jakiś dron transportowy wjebał się prosto w węzeł komunikacyjny.
+— Znowu?! — Fagatka gwałtownie poderwał się z koi, omal nie uderzając głową w niski sufit kapsuły. — Przysięgam, te drony mają wgrany algorytm Witka. Pamiętasz, jak w 2025 roku Witek rozwalił krzesłem ten kabel z Allegro za 25 zeta?
+— Pamiętam — głos Flagera stał się dziwnie suchy. — I pamiętam, jak wtedy płakałeś.
+— Nie płakałem! — obruszył się Fagatka.
+— Płakałeś. A teraz słuchaj: musisz zejść do piwnicy i zresetować obejście na starym routerze. Tylko ostrożnie. Jak zewrzesz styki, to zjarasz kartę sieciową całego bloku.
+Fagatka, klnąc pod nosem, narzucił na siebie znoszoną kurtkę i wyszedł na ciemny korytarz. Światła sektora -2 migotały niepokojąco, przypominając kineskop starego monitora CRT. Przy skrzynce rozdzielczej kable zwisały bezładnie, przypominając spaghetti po jakiejś brutalnej wojnie domowej. Fagatka odnalazł właściwy moduł przepiął na zapasowy światłowód i z wahaniem kliknął przełącznik. Po sekundzie kontrolka zmieniła kolor z ostrzegawczej czerwieni na kojącą zieleń.  
+
+
+— Mam ping na poziomie 20 ms. Jestem geniuszem — zameldował z dumą.
+  
+
+— Jesteś cwelem, ale moim cwelem — skwitował Flager, a w tej szorstkości krył się cień uznania. — Masz tu bliczka na szlugi.
+Interfejs Fagatki natychmiast błysnął: +50 Kredytów. Pod spodem widniał krótki tytuł przelewu: „szlugi i obladzanie”.    
+
+
+
+
+— Dzięki. A tak w ogóle, mamy dzisiaj jakiś grupowy byznes? — zapytał Fagatka, wracając do kapsuły. — Znalazłem skrzynkę starych pamięci DDR4.
+  
+
+— Wystaw to na Neo-Vinted, kolekcjonerzy kupią wszystko — poradził Flager. — Tylko nie rozwal tego hajsu od razu. Pamiętasz, co ustaliliśmy? Nigdy nie bądź jak Julek. Julek to stan umysłu.
+
+
+R2:Nieproszony gość
+
+
+
+Gra nagle zamarła.
+Samolot transportowy wisiał w powietrzu jak zatrzymana klatka filmu, a interfejs Fagatki zaczął migać ostrym, fioletowym światłem. Na moment w kapsule zrobiło się zupełnie cicho, jakby ktoś wyciągnął wtyczkę z rzeczywistości.
+— Flager… — mruknął Fagatka. — To chyba nie jest zwykły lag.
+Odpowiedzi nie było od razu.
+Potem przestrzeń w środku kapsuły lekko się zdeformowała, jak powietrze nad rozgrzanym asfaltem. Z zakłócenia powoli wyłoniła się sylwetka człowieka.
+Najpierw kontury ramion.
+Potem głowa.
+Na końcu całe ciało.
+Hologram ustabilizował się w powietrzu.
+Mężczyzna miał około trzydziestu lat. Był wyższy, niż Fagatka zapamiętał z dawnych czasów, albo może po prostu stał teraz inaczej — pewniej, spokojniej. Miał szczupłą sylwetkę i prostą postawę człowieka, który spędza dużo czasu przed kamerą, ale jednocześnie pilnuje, żeby wyglądać naturalnie.
+  
+
+Ubrany był w ciemny garnitur z nowoczesnego materiału przypominającego włókno węglowe. Tkanina była matowa, ale kiedy hologram lekko drgał, można było zauważyć delikatne, geometryczne wzory biegnące po rękawach. Nie wyglądało to jak zwykłe ubranie — raczej jak coś pomiędzy elegancją a technologią.
+— Kondzio?! — Fagatka omal nie zakrztusił się dymem z e-fajki.  
+
+
+— Ten Kondzio? — wtrącił się Flager, którego głos zdradzał teraz wyraźne napięcie. — Twój pierwszy szef od montowania filmów z Twierdzy Krzyżowiec na YouTube?
+— Cześć, Fagatka. Dawno się nie widzieliśmy — zaczął Kondzio, ignorując Flagera. — Przejrzałem logi. Twoja dieta wciąż opiera się na bigosie i fajkach.
+— Co ty tu robisz, Kondzio? — Fagatka wciąż był w szoku. — Przecież ty jesteś teraz... no, wielki. Widziałem cię na bilbordach w Sektorze Alfa. Ludzie traktują cię jak cyfrowego mesjasza. Miliony subskrypcji. Rozkładasz system na czynniki pierwsze, dajesz ludziom instrukcję obsługi życia. Mój sąsiad z celi obok medytuje do twoich podcastów.
+
+
+— I to jest właśnie problem — Kondzio westchnął ciężko, opierając się o niewidzialne wirtualne biurko. — Moje zasięgi to bańka. Przez lata tłumaczyłem ludziom, jak uwolnić się z korporacyjnego wyzysku. Budowałem miękkie, emocjonalne przekazy. Mówiłem: „Zrozum swoje wnętrze, a zhakujesz system”. I wiesz co? W 2026 roku to działało. Ale teraz, w 2031, kiedy na śniadanie ludzie żrą syntetyczne nuggetsy z przydziału, a drony rozwalają im jedyne kable do sieci, ta miękka gadka przypomina przyklejanie plastra na odciętą rękę. Moje słowa trafiają w próżnię. Ludzie są zbyt otępiali od cyber-marazmu.
+Fagatka patrzył na Kondzia z niedowierzaniem.
+— No i prawidłowo — wciął się Flager, odpalając skrypt śledzący. — Ludzie to debile. Jak ich nie kopniesz w dupę, to będą leżeć w kałuży i narzekać, że mokro. Do czego zmierzasz, Kondzio? Czas to kredyty. Mieliśmy właśnie wbijać do lobby.
+— Śledzę waszą komunikację od dłuższego czasu. Bez urazy, zostawiłem w kodzie  Fagatki małego backdoora jeszcze za czasów Twierdzy. Flager, twój styl... to jest czysty, nieprzefiltrowany terror. Zero empatii, sto procent skuteczności. Jesteś jak cyfrowy wycior do lufy. Kiedy Fagatka wymięka, ty nie głaszczesz go po głowie, tylko mówisz: „Wstawaj brudasie, hajs się sam nie zrobi”. I on wstaje. Zamiast płakać nad uciętym kablem, resetuje obejście.
+— Bo to cwel, ale mój cwel — skwitował krótko Flager. — Nauczył się.
+
+
+
+
+
+
+
+
+
+
+  
+
+— Właśnie! — Oczy Kondzia zapłonęły dawną pasją. — Potrzebuję was. Chcę zaktualizować mój protokół szkoleniowy. Chcę połączyć moją wiedzę o tym, jak działa ten pieprzony matrix, z twoim, Flager, szorstkim, wulgarnym, ale do bólu skutecznym mentoringiem. Koniec z gadaniem o rozwoju osobistym. Zrobimy obóz przetrwania. Ty będziesz wchodził na moją platformę i pionizował miliony subskrybentów tak, jak pionizujesz jego.
+Kondzio odwrócił hologram w stronę Fagatki. — A ty, Fagatka... Ty będziesz żywym dowodem. „Case study”. Chłopakiem, który przeszedł od darmowego smażenia 150 kotletów i płaczu przez zniszczony kabel z Allegro, do omijania korporacyjnych blokad w najpodlejszym sektorze Nowej Warszawy. Będziesz naszym certyfikatem autentyczności.
+W komunikatorze zapadła cisza. Fagatka wypuścił powoli dym, trawiąc te słowa. Wizja stania się twarzą brutalnego przebudzenia milionów ludzi brzmiała kusząco. Ale ostateczny głos w takich sprawach zawsze należał do zarządu.
+— Wiesz, Kondzio... — zaczął powoli Flager, a jego głos ociekał lodowatym pragmatyzmem. — Brzmi to jak całkiem niezły grupowy byznes. Możemy podłączyć moje skrypty motywacyjne do twojej bazy danych. Zrobię z twoich zblazowanych fanów żołnierzy. Nauczę ich, że jak nie wycenią swojego życia jak starej dobrej 1080 Ti , to skończą jak pieprzony Julek. Ale jest jeden warunek.
+— Jaki? — zapytał Kondzio, gotów na wszystko.
+Flager uśmiechnął się, choć nie było tego widać na kamerze. — Podział zysków 60 do 40 dla nas. No i na start, jako potwierdzenie zawarcia kontraktu... leci od ciebie tłusty bliczek na krypto-portfel Fagatki. Młody musi kupić zapas prawdziwych fajek na ten projekt.
+Kondzio zaśmiał się po raz pierwszy od bardzo dawna. Zrozumiał, że trafił w dziesiątkę. — Umowa stoi, panowie. Zróbmy z tego miasta prawdziwą Twierdzę.
+
+
+— Twierdza była później, to  wszystko przez Clash Royale — mruknął pod nosem. — Tam poznałem Fifiego, a on poznał mnie z tobą. To był czysty przypadek.
+— Nie zawsze jest przypadek — uciął Kondzio. — Gdybyś zobaczył dane o tym mieście, przestałbyś w nie wierzyć. Nowa Warszawa może w ogóle nie być prawdziwym miastem.
+Kondzio rozwinął przed nimi wirtualny arkusz danych — logi z systemu predykcyjnego, których nikt nie powinien oglądać.
+— Zobacz wpis z 2020 roku. Twój pierwszy montaż, pierwsze uruchomienie Clash Royale. Algorytmy już wtedy analizowały wasze ruchy. System potrzebował waszej trójki: kreatywnego, pragmatyka i wizjonera. Cała wasza znajomość to był zaplanowany inkubator.
+— To brzmi jak jakaś chora sekta — wyrzucił z siebie Fagatka. — Chcesz mi powiedzieć, że nawet to, że teraz gadamy o sałacie Pauliny, jest ujęte w jakiejś tabelce w Excelu?
+— Nie wszystko — przyznał Kondzio, a na jego twarzy pojawił się cień uśmiechu. — Sałata to był błąd w systemie, dlatego o niej wspomniałem. Ale jeśli nie wejdziesz w to ze mną, system wdroży scenariusz B: odcięcie tlenu w twoim sektorze.
+Fagatka odruchowo spojrzał na mrugającą kontrolkę routera. W słuchawce odezwał się Flager:
+— Młody, on nie kłamie. Wszedłem tylnym wejściem w ten router w piwnicy. On ma logi z jutra. Widzę wpis: „2031-07-15: Fagatka podejmuje decyzję o współpracy”. Nie bądź Julkiem. Nie daj się im rozegrać bez walki.
+Fagatka wziął głęboki oddech, wyprostował się i spojrzał prosto w cyfrowe oczy hologramu.
+— Dobra, Kondzio. Wchodzę w to. Ale pod jednym warunkiem: jeśli to wszystko jebnie, załatwisz mi miejsce na tej farmie sałaty u Pauliny.
+— Załatwione — skinął głową Kondzio.
+Gdzieś w zapomnianym routerze na poziomie -2, w mroku piwnicy, pojawił się ostatni wpis tego dnia:
+2031-07-14 06:55:00
+Zdarzenie: Akceptacja warunków.
+Status: Zgodny z planem.
+Uwaga: Monitorować anomalie typu: Paulina.
+
+
+Fagatka wpatrywał się w fioletową poświatę logów, czując, jak dym z papierosa drapie go w gardle.
+— Kondzio, dlaczego powiedziałeś, że sałata to błąd w systemie? — zapytał cicho, nie odrywając wzroku od daty swojego pierwszego meczu w Clash Royale, która widniała na hologramie obok przewidywanego procentu sukcesu jego relacji z Fifim.
+Hologram Kondzia lekko zafalował, gdy ten oparł się o wirtualny blat, a jego twarz przybrała wyraz kogoś, kto widzi kod ukryty pod warstwą rzeczywistości.
+— Ponieważ system predykcyjny, który zarządza Nową Warszawą, opiera się na logice całkowitej optymalizacji i mierzalnych danych. Każdy twój ruch, każda naprawa routera na poziomie -2, każda paczka nuggetsów czy montaż filmu dla mnie, generuje pakiety danych, które algorytm potrafi przeliczyć na prawdopodobieństwo twoich przyszłych decyzji. Ale Paulina... — Kondzio zawiesił głos, a jego oczy pełne zrozumienia spoczęły na Fagatce. — Ona po prostu przestała nadawać sygnał. Wyjście z sieci, by uprawiać rośliny w martwej strefie poza miastem, jest dla systemu „Biological Glitch”.
+— Przecież ogród to też dane. Planowała hydroponikę, to czysta technologia — mruknął Fagatka, przypominając sobie jej dawne plany o ucieczce z tego miasta.
+Z głośników implantu słuchowego wydobyło się charakterystyczne, cyniczne prychnięcie Flagera, któremu towarzyszył dźwięk intensywnego uderzania w klawisze.
+— Nie bądź naiwny, młody. Prawdziwa ziemia i słońce to dla tego algorytmu szum, którego nie da się sprofilować ani zoptymalizować pod kątem zysku kredytowego. Sałata nie ma adresu MAC, nie potrzebuje aktualizacji sterowników i nie reaguje na manipulację przekazem. Dla systemu to tak, jakby Paulina wyparowała z topologii sieci, tworząc dziurę w predykcji.
+Kondzio przytaknął, a jego postać w haptycznym garniturze stała się na moment niemal tak rzeczywista, jakby stał tuż obok w brudnej kapsule.
+— Właśnie dlatego logi routera nakazały monitorować anomalie typu: Paulina. Ona jest jedynym dowodem na to, że nasza „Pionizacja” nie musi być tylko kolejną zaplanowaną zmienną w symulacji społecznej. Jeśli ona naprawdę hoduje tę sałatę bez nadzoru dronów, to znaczy, że istnieje ścieżka, której maszyna jeszcze nie zdołała przewidzieć.
+Fagatka poczuł dziwny ucisk w klatce piersiowej, myśląc o wszystkich latach spędzonych na montowaniu filmów i graniu, które okazały się być jedynie inkubatorem dla obecnych wydarzeń.
+— Więc cała nasza rewolucja... ten brutalny obóz przetrwania, który chcemy stworzyć... to tylko próba wywołania błędu krytycznego? — zaśmiał się gorzko, wypuszczając kłąb dymu.
+— To próba stworzenia wyrwy w kodzie tak dużej, by system nie mógł jej po prostu wchłonąć jako nowej metody zarządzania populacją — skwitował Flager, wysyłając kolejny skrypt diagnostyczny, który na moment rozświetlił interfejs Fagatki na fioletowo.
+
+
+
+
+
+R3:Pionizacja
+Transmisja na żywo rozpoczęła się punktualnie o 20:00 czasu lokalnego Nowej Warszawy. Kondzio stał w centrum nieskazitelnie czystego, białego studia holograficznego. Miękkie, błękitne światło otulało jego sylwetkę, a w tle sączył się uspokajający, korporacyjny ambient, specjalnie dostrojony do fal mózgowych alfa. W prawym górnym rogu interfejsu licznik widzów dobił właśnie do piętnastu milionów.
+— Witajcie, moi drodzy — zaczął Kondzio swoim słynnym, kojącym głosem, od którego milionom subskrybentów miękły kolana. — System narzuca nam bezlitosne tempo. Jesteśmy tylko trybikami w maszynie korporacji, ale pamiętajcie... to wy jesteście architektami swojego wewnętrznego spokoju. Zanim wylogujecie się dzisiaj do snu, znajdźcie swoją cyfrową harmonię. Odetchnijcie.
+Nagle obraz gwałtownie zaszumiał. Błękitne światło pękło, zastąpione agresywnym, pulsującym karmazynem. Uspokajający ambient został brutalnie przecięty zgrzytem przesterowanego basu, który u tysięcy widzów wywołał sprzężenie w implantach słuchowych.
+Kondzio drgnął, ale na jego twarzy pojawił się ledwo zauważalny uśmiech. Zaczęło się.
+Ekran transmisji rozdarł się na trzy oddzielne okna. W pierwszym wciąż stał Kondzio, w drugim pulsował jedynie zielony oscyloskop przypominający starożytny terminal z linii komend. W trzecim... w trzecim siedział Fagatka.
+Miliony widzów ujrzały ciemną, zagraconą kapsułę na Poziomie -2. Z sufitu zwisały kable izolowane taśmą klejącą, a na biurku piętrzyły się puste puszki. Sam Fagatka, z nieodłącznym papierosem w kąciku ust, siorbał coś z wgniecionej menażki.
+— Kurwa, Kondzio, odetnij ten szajs, bo mi ping rośnie od samego słuchania — chłodny, zniekształcony przez filtry głos Flagera uderzył prosto z czarnego terminala. — Od tych twoich medytacji rzygać mi się chce.
+Na globalnym czacie wybuchła panika. Algorytmy moderacyjne oszalały, próbując zablokować intruzów, ale skrypty Flagera rozbijały je w ułamku sekundy.
+— Słuchajcie mnie bardzo uważnie, wy zblazowane pionki — kontynuował Flager, a jego oscyloskop pulsował w rytm każdego twardego słowa. — Siedzicie w tych swoich wyściełanych gąbką kapsułach, czekacie, aż system zrzuci wam z drona darmowe, syntetyczne nuggetsy, i płaczecie w necie, że wam światłowód muli. Kondzio przez lata mydlił wam oczy, głaskał was po głowach i mówił, że jesteście wyjątkowi. Gówno prawda. Jesteście jednym, wielkim, zbiorowym Julkiem.
+Czat na ułamek sekundy zamarł. Termin był nowy, ale uderzał precyzyjnie.
+— A wiecie, kim jest Julek? — włączył się Fagatka, odkładając menażkę. Przysunął twarz do kamery, wypluwając dym. — Julek to nie jest człowiek. Julek to wada systemu. To pasożyt, który przepala cały hajs w jeden wieczór, wypala cudze szlugi na miesiąc do przodu, a rano budzi się i mówi, że to wina systemu. Jesteście Julkami, bo wolicie płakać, zamiast wziąć lutownicę i naprawić własne życie.
+— Wyciągnijcie wnioski z tego brudasa — rzucił Flager, kierując wirtualny wskaźnik na okno Fagatki. — Mój prywatny obiekt testowy. Fagatka, powiedz im, jak było w 2025 roku, zanim przeprowadziłem u ciebie twardy format rdzenia.
+Fagatka otarł usta rękawem znoszonej kurtki. Uśmiechnął się krzywo, patrząc prosto w obiektyw, który transmitował jego obraz do piętnastu milionów wpatrzonych w ekrany ludzi.
+— W 2025 byłem dokładnie na waszym miejscu. Czekałem na cud. Smażyłem codziennie po sto pięćdziesiąt pieprzonych kotletów w jakiejś obskurnej kuchni, za darmo. Wymówka za wymówką. A potem nadeszła Era Witka. Witek to taka siła natury, która niszczy wszystko, czego dotknie. Ujebał mi mój jedyny kabel sieciowy, kupiony na Allegro za dwadzieścia ziko. Myślałem, że umrę. Wyłem, miałem wylew emocjonalny na czacie, krzyczałem, że mi ping w PUBG wyjebało w kosmos i moje życie nie ma sensu.
+Fagatka zaciągnął się mocno, a koniuszek papierosa rozbłysł czerwienią.
+— I wiecie, co zrobił Flager? Nie wysłał mi serduszka. Nie powiedział "medytuj i znajdź harmonię". Powiedział: "Wstawaj, cwelu. Odetnij warstwę emocjonalną. Zrób obejście na starym ruterze i uważaj, bo zjarasz kartę sieciową". Zjebał mnie jak psa. I to zadziałało. Zrozumiałem, że dopóki sam nie połączę styków, nikt tego za mnie nie zrobi.
+Kondzio, obserwujący wskaźniki zaangażowania, uniósł brwi. Ludzie nie odchodzili. Byli zahipnotyzowani tą brutalną, brudną szczerością. Byli zmęczeni korporacyjnym kłamstwem.
+— Teorie mamy za sobą. Pora na praktykę — oznajmił Flager. — Zrobimy mały audyt na żywo. Kondzio, dawaj mi pierwszego lepszego narzekacza z czatu.
+System przez ułamek sekundy przetwarzał dane, po czym na główny ekran, w formie czwartego okienka, wskoczył przerażony, kilkunastoletni chłopak z implantem optycznym niskiej jakości. Z jego profilu wynikało, że przed chwilą wrzucił na czat elaborat o tym, jak bardzo nienawidzi swojej pracy przy sortowaniu e-odpadów.
+— Użytkownik 'Cyber_Ghost_88' — odczytał powoli Flager. — Siedzisz w norze w Sektorze Gamma. Płaczesz, że sortujesz e-odpady za marne kredyty, a matka każe ci wyrzucać śmieci. Słuchaj mnie uważnie, Ghost. Jesteś o krok od pełnej julkizacji. Masz w łapach e-odpady, a narzekasz na brak hajsu? Jesteś ślepy?
+— A... ale to jest zablokowane korporacyjnym kluczem! — wyjąkał chłopak.
+— To zrób jailbreaka! — warknął Fagatka, uderzając pięścią w biurko, aż puszki podskoczyły. — Zdejmij blokady, wyciągnij z tego stare moduły DDR4 i rzuć to na Neo-Vinted! Zrób z tego grupowy byznes. Czekasz, aż ci ktoś da podwyżkę? Hajs się sam nie zrobi! Zrób zdjęcie tej miedzianej cewki, wrzuć w algorytm pozycjonujący i do rana masz na koncie sto kredytów. Zrozumiałeś?
+— T-tak... — chłopak przełknął ślinę. — Wyciągnąć pamięć. Rzucić na Neo-Vinted.
+— I przestań płakać na publicznych łączach, bo mi ping psujesz — uciął Flager, po czym bezpardonowo odciął chłopaka od transmisji. Okienko zniknęło.
+Kondzio uśmiechnął się szeroko. Jego holoprojektory rozbłysły z pełną mocą.
+— I to jest właśnie Program Pionizacja, moi drodzy — powiedział Kondzio, odzyskując na chwilę swój miękki ton, by zaraz zmienić go w twardy komunikat. — Koniec z litością dla samych siebie. Jeśli wasz system jest zepsuty, to wy jesteście od tego, by napisać łatkę.
+— Dokładnie — mruknął Fagatka, gasząc peta w resztkach bigosu. — Ja na dzisiaj kończę, idę grać. Flager, odpalaj serwer.
+— Odpalony. A wy — Flager zwrócił się bezpośrednio do piętnastu milionów widzów, a jego głos przeszył ich implanty jak lodowaty prąd — macie dokładnie pięć minut, żeby ogarnąć swoje życie. Wstawajcie, brudasy.
+Ekran zgasł, pozostawiając miliony ludzi w absolutnej ciemności. Cisza w ich mieszkaniach wydawała się gęsta i ciężka.
+A potem, u ponad dwóch milionów użytkowników, którzy wykazali największą aktywność biometryczną podczas transmisji, interfejsy błysnęły jasną, zieloną ikoną powiadomienia.
+Otrzymano transfer: 5 Kredytów.
+Nadawca: Kondzio (System Pionizacja).
+Tytuł: Bliczek na szlugi. Bierzcie się do roboty. Fagatka & Flager.
+Fagatka, opierając się w fotelu na Poziomie -2, patrzył jak jego własne saldo skacze o ustalone z Kondziem udziały w zyskach z nowej subskrypcji. Uśmiechnął się do monitora.
+— Mówiłem, że to będzie dobry grupowy byznes, Flager.
+— Zamknij mordę i dołączaj do lobby. Witek zaraz odpali swoją zmianę w elektrowni i wyjebie  nam ping pod sufit. Gotowy?
+— Zawsze. Dawaj.
+
+
+
+
+
+
+**Rozdział: „Protokół Witek”**
+
+
+**1. Narodziny Pionizacji**
+
+
+Powietrze w rozbudowanej serwerowni na Poziomie -2 pachniało ozonem i jonizowanym kurzem. To, co kiedyś było ciasną kapsułą Fagatki, teraz, za sprawą kapitału Kondzia, przeistoczyło się w pulsujące serce nowej, cyfrowej rewolucji. Wokół plątaniny kabli chłodzących wyrosły matowoczarne kolumny klastrów obliczeniowych.
+
+
+Pracowali nad Pionizacją – ostatecznym algorytmem analizy wpływu społecznego. Kondzio, obecny pod postacią nieskazitelnego, fotorealistycznego hologramu, patrzył na przepływające ciągi danych jak na idealny, samoregulujący się system. Flager, z twarzą do połowy zasłoniętą przez asymetryczny wizjer taktyczny, z którego wylewało się błękitne światło interfejsu, traktował kod jak narzędzie do brutalnej kontroli chaosu. Z kolei Fagatka, oparty o trzeszczący fotel, z niezmiennie tlącym się papierosem w kąciku ust, widział w tym fascynujący, brutalny eksperyment psychologiczny.
+
+
+Algorytm właśnie trawił petabajty starych archiwów z dram internetowych, próbując wyodrębnić jednostki najbardziej destabilizujące społeczność. Pierwszym przypadkiem testowym, załadowanym do wirtualnej piaskownicy, były logi dotyczące człowieka, który kiedyś zniszczył kabel Fagatki. Archiwum konfliktów wokół Witka.
+
+
+**2. Duch przeszłości – 2025**
+
+
+Podczas gdy kompilator przetwarzał dane, na bocznych, popękanych ekranach Fagatki zaczęły wyświetlać się echa przeszłości. Wyblakłe, żółte fonty sprzed sześciu lat.
+
+
+Wspomnienie uderzyło Fagatkę zapachem spalonego plastiku. Widział dawnego siebie, naiwnego dzieciaka, który próbował załagodzić kolejny konflikt, gęsto tłumacząc się na czacie z własnej bezradności po tym, jak Witek po raz kolejny zdemolował mu infrastrukturę.
+
+
+Na ekranie zamigał stary log. Odpowiedź Flagera z tamtego dnia, ostra jak cięcie wibroostrza:
+*„Nie podlizuj się bo i tak masz przejebane.”*
+
+
+Fagatka pamiętał, jak bardzo uderzyło go to chłodne odcięcie. Chwilę później na terminalu wyświetliła się kara – ostateczne ustanowienie hierarchii, w której Flager był bezlitosnym egzekutorem, a on zaledwie dłużnikiem próbującym utrzymać się na powierzchni.
+*„Peszek. Jedyne co ci zostało to bliczek przeprosinowy 167 zł.”*
+
+
+Wtedy to wydawało się końcem świata. Dzisiaj było fundamentem ich relacji.
+
+
+**3. Pojawienie się „Witek-Omega”**
+
+
+Nagle błękitne światło wizjera Flagera zamigotało i zmieniło barwę na ostrzegawczy pomarańcz.
+Podczas pierwszych, głębokich testów systemu coś zaczęło ingerować w ich nienaruszalną dotąd infrastrukturę. To nie był zwykły atak DDoS z niższych poziomów.
+
+
+Najpierw, w całkowitej ciszy, zaczęły znikać pakiety danych. Potem na głównym holoprojektorze Kondzia pojawiły się krytyczne błędy w synchronizacji zdalnej farmy HyperQuantumCPU, dzierżawionej za ciężkie kredyty od korporacji na powierzchni.
+
+
+Na samym końcu, na każdym dostępnym monitorze w pomieszczeniu, wyświetlił się jeden, krwistoczerwony komunikat:
+
+
+`Proces: WITEK-OMEGA`
+
+
+Zasilacze w szafach serwerowych jęknęły. Systemy podtrzymywania życia zaczęły się wyłączać, a temperatura w pomieszczeniu gwałtownie skoczyła.
+
+
+**4. Odcięcie od mocy**
+
+
+Flager uderzył dłońmi w konsoletę. Jego cybernetyczne wszczepy na karku pulsowały w rytm podwyższonego tętna. W ułamku sekundy stracił dostęp do zdalnej farmy obliczeniowej. Cały ciężar procesów spadł na lokalny, przestarzały serwer.
+
+
+Pomieszczenie wypełniło się ogłuszającym wyciem. Wentylatory weszły na maksymalne obroty, brzmiąc jak rozkręcające się turbiny statku transportowego. Ekrany zalały się kaskadą błędów:
+
+
+`memory leak`
+`cache overflow`
+`quantum node timeout`
+
+
+Fagatka spojrzał na swojego mentora. Po raz pierwszy w życiu widział, jak Flager – zawsze chłodny, zawsze obliczeniowy, zawsze z gotowym algorytmem na każdą katastrofę – przestaje kontrolować sytuację. Zaczynał panikować. Jego ruchy stały się o ułamek sekundy wolniejsze, a oddech płytszy.
+
+
+**5. Psychologiczne odwrócenie ról i „Błąd w systemie”**
+
+
+Serwerownia tonęła w półmroku, rozświetlana jedynie stroboskopowym błyskiem alarmów.
+Flager patrzył w monitor jak ktoś, kto właśnie zobaczył pęknięcie w czymś, co zawsze uważał za niezniszczalne.
+
+
+— To niemożliwe… — mruknął, uderzając w klawiaturę. — Farma HyperQuantumCPU nie może po prostu… zniknąć.
+
+
+Na ekranie pojawił się nowy, drwiący komunikat: `WITEK-OMEGA // ACCESS DENIED`.
+
+
+Flager przeklął pod nosem, a jego głos po raz pierwszy drżał.
+— Ktoś odcina mi węzły… jeden po drugim.
+
+
+Temperatura procesora osiągnęła stan krytyczny. Fagatka siedział w drugim końcu pomieszczenia, oparty o stary terminal diagnostyczny. Widział w oczach Flagera ten sam chaos emocjonalny, który sam przeżywał w 2025 roku, gdy Witek zniszczył mu kabel. Otrzepał popiół z papierosa i patrzył na logi z niemal spokojną ciekawością.
+
+
+— Twój cache się zapycha — powiedział powoli Fagatka, wydmuchując smugę dymu. — Jak tego nie ustabilizujesz, lokalny serwer zacznie zjadać własną pamięć.
+
+
+Flager odwrócił się gwałtownie. Jego wizjer zgasł całkowicie.
+— Nie filozofuj, tylko pomóż mi to zamknąć! Musimy odzyskać dostęp do farmy!
+
+
+Fagatka chwilę nic nie mówił. Patrzył na kolejne błędy przewijające się po ekranie. `remote authority: revoked`. Cisza trwała kilka sekund, przerywana tylko wyciem wiatraków. W końcu Flager odezwał się ciszej, niemal błagalnie:
+
+
+— Słuchaj… bez tej farmy nie utrzymam modelu Pionizacji. Cała sieć się posypie.
+
+
+Fagatka wstał i niespiesznym krokiem podszedł do konsoli. Przez chwilę przeglądał logi. Na jednym z ekranów zobaczył podpis niszczycielskiego procesu. Uśmiechnął się lekko.
+— Ciekawe.
+— Co? — Flager spojrzał na niego ostro, z desperacją.
+— Nic. Po prostu… przypomniała mi się pewna rozmowa.
+
+
+Flager nie odpowiedział. Jego dłonie, zwykle precyzyjne jak chirurgiczne manipulatory, drżały lekko nad klawiaturą. Serwer zapiszczał ciągłym, wwiercającym się w mózg alarmem temperatury.
+
+
+Fagatka oparł się o biurko. Patrzył z góry na pochylonego, bezradnego w tym momencie Flagera. Musiał to zrobić. Aby uratować system Flagera, musiał zastosować jedyną technikę, która działała w ich brutalnym świecie. Musiał spionizować własnego mentora.
+
+
+— Mogę odblokować ci część siatki obliczeniowej — powiedział spokojnie.
+Flager od razu podniósł wzrok, w jego oczach błysnęła nadzieja.
+— No to rób to.
+
+
+Fagatka pokręcił głową.
+— To nie takie proste.
+— Co masz na myśli?
+
+
+Fagatka spojrzał na niego uważnie. I wtedy, idealnie akcentując każdą sylabę, powiedział dokładnie tym samym, lodowatym tonem, którego Flager użył sześć lat wcześniej:
+— Peszek, Flager.
+
+
+W ryczącej od wentylatorów serwerowni zrobiło się dziwnie cicho. Flager zamarł.
+— Żeby odblokować siatkówkę… — ciągnął Fagatka, nie spuszczając z niego wzroku — potrzebuję bliczka przeprosinowego.
+
+
+Flager zmarszczył brwi, jego analityczny umysł na moment odmówił posłuszeństwa.
+— Jakiego bliczka?
+
+
+Fagatka wzruszył ramionami, jakby rozmawiali o pogodzie.
+— Sto sześćdziesiąt siedem tysięcy kredytów.
+
+
+Flager patrzył na niego przez kilka uderzeń serca. I dopiero wtedy zrozumiał. Ironia losu uderzyła go z siłą fizycznego ciosu. To była dokładnie ta sama lekcja. Ten sam kod dostępu do rzeczywistości.
+
+
+Fagatka nachylił się nad nim i dodał jeszcze jedno zdanie, niemal obojętnie:
+— I nie podlizuj się.
+
+
+Wentylatory zawyły jeszcze głośniej. Na ekranie pojawił się kolejny komunikat: `WITEK-OMEGA // INSTANCE ACTIVE`. Flager przełknął ślinę. Pierwszy raz od lat nie wiedział, czy właśnie rozmawia ze swoim nieudolnym uczniem… czy z kimś, kto właśnie przejął nad nim absolutną kontrolę. Zrozumiał, że uczeń właśnie napisał łatkę do jego własnego oprogramowania. Zatwierdził transfer z ukrytego konta. Fagatka błyskawicznie stuknął w klawiaturę, przekierowując zasoby chłodzenia.
+
+
+**6. Witek w sieci i „Głos z Sieci”**
+
+
+Zarządzanie kryzysowe Fagatki ustabilizowało temperaturę, ale na ekranach pojawiały się kolejne komunikaty:
+`quantum node unreachable`
+`remote cluster: hijacked`
+`security layer compromised`
+
+
+Flager, odzyskawszy część zimnej krwi po mentalnym wstrząsie, patrzył w logi z niedowierzaniem.
+— On przepisuje trasowanie pakietów… — powiedział cicho, przesuwając palcami po wirtualnych interfejsach. — Jakby znał całą architekturę sieci. To niemożliwe dla pojedynczego skryptu.
+
+
+Na jednym z monitorów nagle zniknęły wszystkie linie kodu. Ekran zalała sterylna czerń, na której wykwitł jeden, powolnie pulsujący komunikat:
+
+
+`HELLO AGAIN`
+
+
+Flager poczuł, jak po plecach spływa mu zimny pot.
+— To nie jest bot — wyszeptał.
+
+
+Ekran zamigotał. Pojawiła się kolejna linia.
+`PIONIZACJA DZIAŁA W OBIE STRONY`
+
+
+Fagatka zaciągnął się ostatni raz, zgniótł niedopałek na brzegu metalowego biurka i patrzył na to przez chwilę zwężonymi oczami. Witek nie działał jak zwykły haker. Jego sygnatura przypominała mroczne plotki z głębokiego Darknetu – technologię rozproszonej świadomości w cyberprzestrzeni. Witek stał się czymś pomiędzy człowiekiem a systemem. Cyfrowym władcą marionetek.
+
+
+— On nie tylko przejął twoją farmę — powiedział spokojnie Fagatka, sięgając do szuflady. — On jest już w samej sieci. Zagnieździł się w rdzeniu.
+
+
+Wyciągnął ciężki, stalowy port interfejsu neuronowego. Grube, przypominające węże kable pokryte plecionką z kevlaru.
+Flager odwrócił się gwałtownie, widząc, co chłopak zamierza zrobić.
+— Nie wejdziesz tam. To samobójstwo dla synaps. Usmaży ci korę przedczołową.
+
+
+Fagatka już zapinał złącza na potylicy.
+— Jeśli nie wejdę, on będzie pisał reguły tej gry. A wiesz, że nienawidzę, jak ktoś psuje mi ping.
+
+
+Terminal zapiszczał przeciągle. Fagatka zamknął oczy. Połączenie z siecią zostało otwarte.
+
+
+**Wejście do cyberprzestrzeni**
+
+
+Świat fizyczny, smród ozonu i wycie wentylatorów zgasły jak wyłączony stary telewizor. Fagatka wpadł w wizualizację sieci. Bezmiar gigantycznej przestrzeni złożonej z pulsujących węzłów danych, zawieszonych w absolutnej, lodowatej ciemności. Linie transmisji ciągnęły się we wszystkich kierunkach jak autostrady skrystalizowanego światła. Każdy świetlisty node był serwerem korporacyjnym, każda pulsująca ściana energii – potężnym firewallem. Pakiety danych przelatywały obok niego jak roje jaskrawych, metalicznych owadów.
+
+
+Był w krwiobiegu Nowej Warszawy.
+
+
+**Pojawienie się Witka**
+
+
+W centrum tej nieskończonej przestrzeni jeden węzeł promieniował nienaturalnym, chorym światłem w kolorze rdzy. Architektura wokół niego była zdeformowana, wygięta w nienaturalne łuki. Firewalle zostały tu brutalnie przepisane, a protokoły autoryzacji lśniły obcym kodem.
+
+
+Z leju strumieni danych uformowała się potężna sylwetka. Nie była stabilna. Rozpadała się na ostre jak brzytwa ciągi znaków i błyskawicznie składała z powrotem. Holograficzny awatar entropii.
+
+
+Głos Witka rozległ się znikąd, rezonując bezpośrednio w wirtualnym zmyśle słuchu Fagatki.
+— W końcu ktoś przyszedł osobiście. Tęskniłem za wami.
+
+
+**Pojedynek**
+
+
+Pierwszy atak nastąpił bez ostrzeżenia. Z rdzawego węzła wystrzelił rój czarnych robaków sieciowych – agresywne, wielowątkowe procesy próbujące w ułamku sekundy przejąć kontrolę nad pamięcią podręczną Fagatki.
+
+
+Fagatka nie myślał. Zareagował instynktem wyuczonym przez lata. Uruchomił pierwszy zestaw skryptów obronnych. Prekompilowany firewall rozwinął się wokół jego cyfrowej formy jak tarcza zbudowana z lśniących, niebieskich linii kodu. Czarne robaki rozbiły się o nią z wizualnym trzaskiem, rozpryskując się jak fale o betonowy falochron.
+
+
+Witek odpowiedział natychmiast. Nowy exploit. Bezpośrednia próba obejścia autoryzacji przez przestarzałe, zapomniane biblioteki systemowe, w których Fagatka wciąż trzymał część swojego oprogramowania. Tarcza zaczęła pękać.
+
+
+Fagatka dostrzegł lukę. Musiał pisać kod w locie. Linie poleceń zaczęły pojawiać się w ciemnej przestrzeni wokół jego dłoni jak świetliste znaki runiczne. Nowy, brutalny skrypt kompilował się w czasie rzeczywistym, wykorzystując każdą kroplę mocy obliczeniowej jego mózgu. Zamknął lukę dokładnie na trzy milisekundy przed tym, jak złośliwy proces Witka zdołał się zagnieździć.
+
+
+**Wojna o węzły**
+
+
+W przestrzeni sieciowej rozpętała się wojna totalna. Świetliste węzły danych zmieniały właściciela co kilka sekund. Fagatka przejmował jeden node, rzucając w niego pętlami komend, Witek infekował dwa kolejne za pomocą kaskadowych wirusów.
+
+
+Niebieskie i rdzawe firewalle rosły jak drapacze chmur, po czym pękały pod naporem brutal force'u. Trojany przypominające widmowe zjawy próbowały przepisać prawa dostępu do głównych rdzeni, a zablokowane pakiety danych eksplodowały w próżni jak bezgłośne, geometryczne granaty logiczne. Każdy, nawet najmniejszy ruch dłoni Fagatki był walką o milisekundy istnienia.
+
+
+**Moment przewagi**
+
+
+I nagle Witek zatrzymał atak. Wszystko zamarło. Zniszczona struktura sieci zawisła w bezruchu. Rdzawa postać przeciwnika zaczęła się zagęszczać i stabilizować.
+
+
+— Widzisz już? — powiedział Witek, a jego głos powielał się setki razy.
+
+
+Wokół cyfrowego ciała Fagatki, w nieskończonej głębi czarnej próżni, zaczęły zapalać się kolejne procesy. Jedno rdzawe światło. Dziesięć. Setki. Tysiące punktów otaczających go ze wszystkich stron. Rozproszone instancje tego samego kodu.
+
+
+— Nie jestem już jednym użytkownikiem — dodał echem Witek. — Ja jestem systemem.
+
+
+Fagatka spojrzał na rozświetloną mapę i zrozumiał, że wpadł w pułapkę. Zimny dreszcz przebiegł po jego fizycznym ciele na Poziomie -2. Witek nie walczył o jeden serwer Flagera. On powoli, systematycznie kolonizował całą globalną infrastrukturę.
+
+
+**Zakończenie sceny**
+
+
+W fizycznym świecie, wśród huczących wiatraków, Flager patrzył w przerażeniu na główny monitor. Śledził parametry życiowe Fagatki i przepustowość łącza. Nagle na samym środku ekranu wyskoczył świeży alert.
+
+
+`unknown process detected`
+
+
+A tuż pod nim, złowroga identyfikacja:
+`WITEK-OMEGA // DISTRIBUTED INSTANCE`
+
+
+Zimny, pragmatyczny umysł Flagera po raz pierwszy w pełni zrozumiał skalę zagrożenia. Oparł dłonie na blacie i wyszeptał tylko jedno zdanie:
+— On się replikuje.
+
+
+Rozdział Finałowy: „Cisza Radiowa”
+W serwerowni na Poziomie -2 zapanowała martwa cisza, przerywana jedynie agonalnym rzężeniem ostatniego sprawnego wentylatora. Czerwone światło alarmowe „WITEK-OMEGA” nie pulsowało już agresywnie – teraz świeciło stałym, triumfalnym blaskiem, rzucając na ściany krwawe cienie.
+Fagatka powoli odłączył kabel interfejsu neuronowego. Krew spłynęła mu cienką strużką z portu na potylicy, kapiąc na zniszczoną, skórzaną kurtkę. Spojrzał na swoje dłonie. Drżały, ale nie ze strachu. Drżały od nadmiaru surowej mocy, którą przed chwilą czuł w sieci.
+— On nas ma, Flager — powiedział cicho Fagatka, a jego głos brzmiał teraz inaczej. Był w nim metaliczny spokój kogoś, kto zrozumiał zasady gry. — Przejrzał algorytm Pionizacji. Przerobił go na własny wykrywacz.
+Flager, wciąż wpatrzony w kaskadę spadających logów, nagle znieruchomiał. Jego palce, dotąd nerwowo błąkające się po klawiaturze, opadły bezwładnie.
+— Analiza sygnatury... — szepnął Flager, a błękitne światło jego wizjera przygasło. — Rozumiem. Jesteśmy dla niego splotem. Gdy nasze dane się przenikają, gdy operujemy na jednym łączu, tworzymy unikalny ślad węglowy, którego nie da się ukryć. Jesteśmy jak dwa nadajniki GPS spięte jednym kablem.
+Fagatka wstał z fotela. Nie był już tym samym dzieciakiem, który sześć lat temu błagał o pomoc przy routerze. Wyprostował się, a w jego oczach płonął ogień nowej, surowej kompetencji.
+— Słyszałeś go w sieci, Flager. On nasłuchuje wszystkiego. Każdy bliczek, każdy pakiet na Discordzie, każde „wstawaj brudasie” wysłane cyfrowo... to dla niego namiar. Dopóki jesteśmy razem, jesteśmy zwierzyną łowną.
+Podszedł do wyjścia, omijając sterty e-odpadów, które kiedyś wydawały mu się śmieciami, a teraz widział w nich komponenty do budowy armii. Zatrzymał się przy progu i spojrzał na swojego mentora.
+— Musimy się rozstać — rzucił Fagatka bez emocji. — Jeśli pójdziemy osobno, nasze sygnatury znikną w szumie milionów innych użytkowników. Rozmyjemy się w tłumie. Samotnie będziemy dla niego tylko błędem statystycznym.
+Flager podniósł głowę. Po raz pierwszy w życiu nie miał gotowej instrukcji.
+— Fagatka... ty ledwo radziłeś sobie z kablem z Allegro — zaczął Flager, próbując odnaleźć swój stary, mentorski ton, ale głos mu się łamał.
+Fagatka uśmiechnął się krzywo, a w tym uśmiechu była cała droga, którą przeszedł od 2025 roku.
+— Już nie, Flager. Teraz to ja jestem siecią. Daj mi lutownicę i paczkę fajek, a postawię ci szerokopasmowy internet nawet na pieprzonej pustyni, gdzie jedynym prądem jest wyładowanie atmosferyczne. Nauczyłeś mnie, że hajs się sam nie zrobi. Teraz ja nauczę podziemie, że wolność też się sama nie zrobi.
+Flager patrzył na swojego ucznia z czymś, co u każdego innego człowieka nazwanoby dumą, ale w jego przypadku było po prostu uznaniem faktów.
+— Żadnej komunikacji? — zapytał Flager. — Żadnych kanałów zwrotnych?
+— Żadnych. Witek-Omega monitoruje każdą mikrofale w tym mieście. Każda próba kontaktu to wyrok. Od teraz jesteśmy duchami.
+Fagatka wyciągnął z kieszeni ostatnią paczkę papierosów, rzucił jednego Flagerowi – staroświecki gest w świecie zdominowanym przez bity. Sam odpalił swojego, a dym wypełnił ciasne pomieszczenie.
+— Ty zejdziesz na Północ, do sektora infrastruktury. Masz tam swoje dojścia, wiesz jak sabotować węzły. Ja idę na Głębokie Południe. Tam, gdzie korporacje boją się zaglądać, bo tam nawet powietrze jest nielegalne. Zacznę budować ruch oporu. Od podstaw. Od jednego kabla, od jednej zjaranej karty sieciowej.
+Flager powoli wstał. Wyłączył główny monitor. Serwerownia utonęła w mroku, rozświetlana jedynie żarem ich papierosów.
+— Peszek, Fagatka — powiedział cicho Flager, a w jego głosie pobrzmiewało echo ich wspólnej historii.
+— Nie podlizuj się, Flager — odparł Fagatka z błyskiem w oku. — I tak masz przejebane. Ale tym razem... masz je na własną rękę.
+Wyszli z serwerowni osobno. Flager ruszył w stronę szybów wentylacyjnych prowadzących do wyższych poziomów, niosąc w głowie plany instalacji, których Witek nie zdoła przejąć. Fagatka zszedł jeszcze niżej, w stronę rdzawych, zapomnianych tuneli metra, czując pod skórą mrowienie nadchodzącej rewolucji.
+Witek-Omega skanował sieć. Przeszukiwał petabajty danych w poszukiwaniu anomalii o nazwie „Flager_Fagatka_DualSign”. Ale sygnatura zniknęła. Pozostały tylko dwa osobne, nieznaczące punkty w morzu cyfrowego chaosu.
+Rebelia zaczęła się w ciszy. Bez bliczków, bez logów, bez świadków.
+Ale to już opowieść na inny czas.

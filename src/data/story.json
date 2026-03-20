@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "intro",
+      "sender": "Flager",
+      "text": "Wstawaj, Misio robota jest. Hajs się sam nie zrobi.",
+      "choices": [
+        {
+          "text": "Kurwa, Flager... Środek nocy. Ja jeszcze śpię.",
+          "next": "intro_grumpy",
+          "audio": "/audio/intro_choice_0.mp3"
+        },
+        {
+          "text": "Już wstaję, daj mi chwilę... Poza tym mam problem biologiczny.",
+          "next": "intro_ready",
+          "audio": "/audio/intro_choice_1.mp3"
+        }
+      ],
+      "audio": "/audio/intro_main.mp3"
+    },
+    {
+      "id": "intro_grumpy",
+      "sender": "Flager",
+      "text": "Dla kogo środek, dla tego środek. Widzę logi twojej siatkówki, spałeś 12 godzin. Odpalaj terminal, ruter w piwnicy siadł. Jakiś dron wjebał się w węzeł.",
+      "choices": [
+        {
+          "text": "Znowu?! Przysięgam, te drony mają wgrany algorytm Witka.",
+          "next": "intro_grumpy_wait",
+          "audio": "/audio/intro_grumpy_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/intro_grumpy_main.mp3"
+    },
+    {
+      "id": "intro_grumpy_wait",
+      "sender": "Flager",
+      "text": "Przestań szczekać. Musisz zejść do piwnicy i zresetować obejście. Wpisz `scan` a potem `bridge`. Jak zewrzesz styki, to zjarasz kartę sieciową całego bloku.",
+      "requiresTerminal": "bridge",
+      "next": "router_fixed",
+      "audio": "/audio/intro_grumpy_wait_main.mp3"
+    },
+    {
+      "id": "intro_ready",
+      "sender": "Flager",
+      "text": "Nie pajacuj, tylko bierz się za robotę. Światłowód leży, drony Witka znowu coś namieszały. Sprawdź terminal, ruter rzęzi.",
+      "choices": [
+        {
+          "text": "Dobra, już sprawdzam. Pamiętasz, jak Witek rozwalił krzesłem ten kabel z Allegro?",
+          "next": "intro_ready_wait",
+          "audio": "/audio/intro_ready_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/intro_ready_main.mp3"
+    },
+    {
+      "id": "intro_ready_wait",
+      "sender": "Flager",
+      "text": "Pamiętam. I pamiętam, jak wtedy płakałeś. Wpisz `scan` żeby znaleźć awarię, potem `bridge`. Tylko ostrożnie ze stykami.",
+      "requiresTerminal": "bridge",
+      "next": "router_fixed",
+      "audio": "/audio/intro_ready_wait_main.mp3"
+    },
+    {
+      "id": "router_fixed",
+      "sender": "Flager",
+      "text": "O, ping spadł do 20 ms. Nie jesteś takim debilem na jakiego wyglądasz. Jesteś cwelem, ale moim cwelem. Łap bliczka na szlugi (+50 kredytów).",
+      "choices": [
+        {
+          "text": "Dzięki. A tak w ogóle, mamy dzisiaj jakiś grupowy byznes?",
+          "next": "chapter2_start",
+          "audio": "/audio/router_fixed_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/router_fixed_main.mp3"
+    },
+    {
+      "id": "chapter2_start",
+      "sender": "System",
+      "text": "R2: NIEPROSZONY GOŚĆ. WYKRYTO ZAKŁÓCENIA RZECZYWISTOŚCI.",
+      "choices": [
+        {
+          "text": "Znalazłam skrzynkę starych pamięci DDR4. Skanuję sygnaturę...",
+          "next": "chap2_intro",
+          "audio": "/audio/chapter2_start_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/chapter2_start_main.mp3"
+    },
+    {
+      "id": "chap2_intro",
+      "sender": "Flager",
+      "text": "Wystaw to na Neo-Vinted, kolekcjonerzy kupią wszystko. Tylko nie rozwal hajsu od razu. Pamiętasz? Nigdy nie bądź jak Julek. Julek to stan umysłu. `connect mem_module_1`.",
+      "choices": [
+        {
+          "text": "Zrozumiałam. Podpięte. Co ty tu robisz, Kondzio?!",
+          "next": "chap2_wait",
+          "audio": "/audio/chap2_intro_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/chap2_intro_main.mp3"
+    },
+    {
+      "id": "chap2_wait",
+      "sender": "Flager",
+      "text": "Kondzio? Ten od montowania filmów z Twierdzy Krzyżowiec? Przejrzał logi... mówi, że twoja dieta to bigos i fajki. `decode` te moduły, póki on tu wisi.",
+      "requiresTerminal": "decode",
+      "next": "chap2_done",
+      "audio": "/audio/chap2_wait_main.mp3"
+    },
+    {
+      "id": "chap2_done",
+      "sender": "Flager",
+      "text": "Moduł oczyszczony. Kondzio chce 'Pionizacji'. Chce połączyć moją wiedzę z twoim certyfikatem autentyczności. Brzmi jak całkiem niezły grupowy byznes.",
+      "choices": [
+        {
+          "text": "60 do 40 dla nas? Tłusty bliczek na start? Wchodzę w to.",
+          "next": "chapter3_start",
+          "audio": "/audio/chap2_done_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/chap2_done_main.mp3"
+    },
+    {
+      "id": "chapter3_start",
+      "sender": "System",
+      "text": "R3: PIONIZACJA. TRANSMISJA NA ŻYWO: 15 MILIONÓW WIDZÓW.",
+      "choices": [
+        {
+          "text": "Wtf? Witek-Omega przypuścił szturm na węzły!",
+          "next": "chap3_intro",
+          "audio": "/audio/chapter3_start_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/chapter3_start_main.mp3"
+    },
+    {
+      "id": "chap3_intro",
+      "sender": "Flager",
+      "text": "Fagatka! System nam siada! Siedzicie w kapsułach i płaczecie, że światłowód muli. Jesteście zbiorowym Julkiem! Wstawajcie brudasy! Odpalaj deck!",
+      "choices": [
+        {
+          "text": "Zaraz, próbuję to odciąć! Uruchamiam protokół!",
+          "next": "chap3_wait",
+          "audio": "/audio/chap3_intro_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/chap3_intro_main.mp3"
+    },
+    {
+      "id": "chap3_wait",
+      "sender": "Flager",
+      "text": "Odpal protokół `defense_grid`. Musisz ręcznie zrzucać zainfekowany cache! To nie jest harmonia Kondzia, to jest wojna! Czyść pole pamięci!",
+      "requiresTerminal": "defense",
+      "next": "chap3_post_defense",
+      "audio": "/audio/chap3_wait_main.mp3"
+    },
+    {
+      "id": "chap3_post_defense",
+      "sender": "Flager",
+      "text": "Udało się. Farma dymi, ale korpo-bank ma zwiechę. To nasza chwila. Peszek, Flager. Potrzebuję bliczka przeprosinowego: 167 tysięcy.",
+      "choices": [
+        {
+          "text": "Nie podlizuj się. Zatwierdzam transfer danych.",
+          "next": "chap3_wait_transfer",
+          "audio": "/audio/chap3_post_defense_choice_0.mp3"
+        }
+      ],
+      "audio": "/audio/chap3_post_defense_main.mp3"
+    },
+    {
+      "id": "chap3_wait_transfer",
+      "sender": "Flager",
+      "text": "Wpisz szybko komendę: `transfer request_funds 167000`. Zanim Witek odetnie dostęp! Nauczę ich, że wolność też się sama nie zrobi!",
+      "requiresTerminal": "transfer",
+      "next": "chap3_done",
+      "audio": "/audio/chap3_wait_transfer_main.mp3"
+    },
+    {
+      "id": "chap3_done",
+      "sender": "Flager",
+      "text": "Transfer potwierdzony. Musimy się rozstać. Od teraz jesteśmy duchami. Peszek, Fagatka. Koniec na dziś, odłącz się.",
+      "choices": [],
+      "audio": "/audio/chap3_done_main.mp3"
+    }
+  ]
+}
